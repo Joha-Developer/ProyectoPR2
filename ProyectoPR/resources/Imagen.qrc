@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="Logo">
+    <file>ParaisoLogo.svg</file>
+  </qresource>
+</RCC>

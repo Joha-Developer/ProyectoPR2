@@ -1,0 +1,9 @@
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ProyectoPR.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/list_install_components.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/install.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/install/local.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/install/strip.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ProyectoPR_autogen_timestamp_deps.dir
+F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ProyectoPR_autogen.dir

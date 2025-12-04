@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-6aff9c91ec1011081eba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ProyectoPR",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ProyectoPR::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProyectoPR-Release-f1853e4b4fb58b0e386e.json",
+					"name" : "ProyectoPR",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ProyectoPR_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProyectoPR_autogen-Release-bb128069382025fc8c26.json",
+					"name" : "ProyectoPR_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ProyectoPR_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProyectoPR_autogen_timestamp_deps-Release-7661be5875b50d020ef9.json",
+					"name" : "ProyectoPR_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release",
+		"source" : "F:/Users/usuario/Documents/MEGA/clases/pr2/PROYECTO/ProyectoPR"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

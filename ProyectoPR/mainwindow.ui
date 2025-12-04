@@ -1,0 +1,1487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>844</width>
+    <height>1018</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_6">
+    <item alignment="Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignVCenter">
+     <widget class="QWidget" name="contenedorInicio" native="true">
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item alignment="Qt::AlignmentFlag::AlignVCenter">
+        <widget class="QLabel" name="label">
+         <property name="minimumSize">
+          <size>
+           <width>450</width>
+           <height>450</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>33</width>
+           <height>92</height>
+          </size>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;:/Logo/ParaisoLogo.svg&quot;/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">Image: url(:/Logo/ParaisoLogo.svg)</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <item>
+       <widget class="QPushButton" name="btnMenuProductos">
+        <property name="minimumSize">
+         <size>
+          <width>120</width>
+          <height>100</height>
+         </size>
+        </property>
+        <property name="font">
+         <font>
+          <family>SansSerif</family>
+          <pointsize>18</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="toolTip">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Productos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>Productos</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnMenuVentas">
+        <property name="minimumSize">
+         <size>
+          <width>120</width>
+          <height>100</height>
+         </size>
+        </property>
+        <property name="font">
+         <font>
+          <family>SansSerif</family>
+          <pointsize>18</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>Ventas</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnMenuReportes">
+        <property name="minimumSize">
+         <size>
+          <width>120</width>
+          <height>100</height>
+         </size>
+        </property>
+        <property name="font">
+         <font>
+          <family>SansSerif</family>
+          <pointsize>18</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>Reporte</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item alignment="Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignVCenter">
+     <widget class="QStackedWidget" name="StackPrincipal">
+      <property name="minimumSize">
+       <size>
+        <width>826</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>826</width>
+        <height>412</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
+      <widget class="QWidget" name="Page_Productos">
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <item>
+           <widget class="QPushButton" name="btnOpcionAgregar">
+            <property name="maximumSize">
+             <size>
+              <width>201</width>
+              <height>111</height>
+             </size>
+            </property>
+            <property name="font">
+             <font>
+              <family>SansSerif</family>
+              <pointsize>14</pointsize>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QPushButton {
+        background-color: #E0E0E0;
+    	color: black;
+        border: 1px bold black;
+        border-radius: 10px;
+		padding:30px;
+        }
+QPushButton:hover {
+        background-color: rgba(107,218,59,0.5);
+        border-left: 5px solid #6BDA3B;
+        font-weight: bold;
+        }
+QPushButton:checked:hover {
+    background-color: #6BDA3B; 
+    color: white;
+	padding-left: 22px;
+}</string>
+            </property>
+            <property name="text">
+             <string>Agregar</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnOpcionEliminar">
+            <property name="maximumSize">
+             <size>
+              <width>201</width>
+              <height>111</height>
+             </size>
+            </property>
+            <property name="font">
+             <font>
+              <family>SansSerif</family>
+              <pointsize>14</pointsize>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <property name="text">
+             <string>Eliminar</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnOpcionVer">
+            <property name="maximumSize">
+             <size>
+              <width>201</width>
+              <height>111</height>
+             </size>
+            </property>
+            <property name="font">
+             <font>
+              <family>SansSerif</family>
+              <pointsize>14</pointsize>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <property name="text">
+             <string>Ver</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item alignment="Qt::AlignmentFlag::AlignHCenter">
+         <widget class="QStackedWidget" name="stackSubMenuProductos">
+          <property name="minimumSize">
+           <size>
+            <width>600</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background: #A9DBFF;
+border: 1px solid black;
+border-radius: 10px;
+</string>
+          </property>
+          <property name="currentIndex">
+           <number>2</number>
+          </property>
+          <widget class="QWidget" name="agregar">
+           <layout class="QVBoxLayout" name="verticalLayout_8">
+            <item alignment="Qt::AlignmentFlag::AlignHCenter">
+             <widget class="QWidget" name="verticalWidget" native="true">
+              <property name="styleSheet">
+               <string notr="true">border:none;</string>
+              </property>
+              <layout class="QVBoxLayout" name="verticalLayout_9">
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QLabel" name="Title_2">
+                 <property name="maximumSize">
+                  <size>
+                   <width>16777215</width>
+                   <height>100</height>
+                  </size>
+                 </property>
+                 <property name="baseSize">
+                  <size>
+                   <width>0</width>
+                   <height>0</height>
+                  </size>
+                 </property>
+                 <property name="font">
+                  <font>
+                   <family>SansSerif</family>
+                   <pointsize>24</pointsize>
+                   <bold>true</bold>
+                  </font>
+                 </property>
+                 <property name="toolTip">
+                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel{
+	border: none;
+	text-align: center;
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Agregar Producto</string>
+                 </property>
+                </widget>
+               </item>
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QWidget" name="entrada" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_3">
+                  <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                   <widget class="QSplitter" name="splitter">
+                    <property name="styleSheet">
+                     <string notr="true">border:none;</string>
+                    </property>
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <widget class="QLabel" name="label_6">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="acceptDrops">
+                      <bool>false</bool>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Código:</string>
+                     </property>
+                    </widget>
+                    <widget class="QLineEdit" name="txtAgregarCodigo">
+                     <property name="minimumSize">
+                      <size>
+                       <width>450</width>
+                       <height>0</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="toolTip">
+                      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}
+</string>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                    </widget>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                   <widget class="QSplitter" name="splitter_2">
+                    <property name="minimumSize">
+                     <size>
+                      <width>100</width>
+                      <height>0</height>
+                     </size>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">border:none;</string>
+                    </property>
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <widget class="QLabel" name="label_5">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="acceptDrops">
+                      <bool>false</bool>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Nombre:</string>
+                     </property>
+                    </widget>
+                    <widget class="QLineEdit" name="txtAgregarNombre">
+                     <property name="minimumSize">
+                      <size>
+                       <width>450</width>
+                       <height>0</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="toolTip">
+                      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                    </widget>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                   <widget class="QSplitter" name="splitter_3">
+                    <property name="styleSheet">
+                     <string notr="true">border:none;</string>
+                    </property>
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <widget class="QLabel" name="label_4">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="acceptDrops">
+                      <bool>false</bool>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Precio:</string>
+                     </property>
+                    </widget>
+                    <widget class="QLineEdit" name="txtAgregarPrecio">
+                     <property name="minimumSize">
+                      <size>
+                       <width>450</width>
+                       <height>0</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="toolTip">
+                      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                    </widget>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                   <widget class="QSplitter" name="splitter_4">
+                    <property name="styleSheet">
+                     <string notr="true">border:none;</string>
+                    </property>
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <widget class="QLabel" name="label_7">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="acceptDrops">
+                      <bool>false</bool>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Stock:</string>
+                     </property>
+                    </widget>
+                    <widget class="QLineEdit" name="txtAgregarStock">
+                     <property name="minimumSize">
+                      <size>
+                       <width>450</width>
+                       <height>0</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>SansSerif</family>
+                       <pointsize>12</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="toolTip">
+                      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}</string>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                    </widget>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QPushButton" name="btnGuardarNuevo">
+                 <property name="font">
+                  <font>
+                   <pointsize>-1</pointsize>
+                   <bold>true</bold>
+                  </font>
+                 </property>
+                 <property name="mouseTracking">
+                  <bool>true</bool>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 20px; 
+    border: none;
+    
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Guardar</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="eliminar">
+           <layout class="QVBoxLayout" name="verticalLayout_10">
+            <item>
+             <widget class="QWidget" name="verticalWidget2" native="true">
+              <property name="styleSheet">
+               <string notr="true">border:none;</string>
+              </property>
+              <layout class="QVBoxLayout" name="verticalLayout_11">
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QLabel" name="Title">
+                 <property name="font">
+                  <font>
+                   <family>SansSerif</family>
+                   <pointsize>24</pointsize>
+                   <bold>true</bold>
+                  </font>
+                 </property>
+                 <property name="toolTip">
+                  <string/>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel{
+	border: none;
+	text-align: center;
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Eliminar Producto</string>
+                 </property>
+                </widget>
+               </item>
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QWidget" name="widget" native="true">
+                 <layout class="QHBoxLayout" name="horizontalLayout_6">
+                  <item>
+                   <widget class="QLabel" name="label_8">
+                    <property name="enabled">
+                     <bool>true</bool>
+                    </property>
+                    <property name="font">
+                     <font>
+                      <family>SansSerif</family>
+                      <pointsize>12</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="acceptDrops">
+                     <bool>false</bool>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Código:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                   <widget class="QLineEdit" name="txtEliminarID">
+                    <property name="font">
+                     <font>
+                      <family>SansSerif</family>
+                      <pointsize>12</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="toolTip">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Código&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string/>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnBuscarParaEliminar">
+                    <property name="font">
+                     <font>
+                      <pointsize>-1</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 25px; 
+    border: none;
+    
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Buscar</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QTableWidget" name="tablaVistaPrevia">
+                 <property name="minimumSize">
+                  <size>
+                   <width>120</width>
+                   <height>100</height>
+                  </size>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F4F4;
+    gridline-color: #CCCCCC;
+    color: #333333;
+	padding:2px;
+    border: 2px solid #45B1FF;
+    border-radius: 10px;
+}
+
+
+QHeaderView::section {
+	border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #45B1FF;
+    text-align: center;
+}
+
+QTableWidget::item:selected {
+    background-color: #2D9CDB; 
+    color: white;
+}
+</string>
+                 </property>
+                 <attribute name="horizontalHeaderCascadingSectionResizes">
+                  <bool>true</bool>
+                 </attribute>
+                 <attribute name="horizontalHeaderMinimumSectionSize">
+                  <number>150</number>
+                 </attribute>
+                 <attribute name="horizontalHeaderDefaultSectionSize">
+                  <number>150</number>
+                 </attribute>
+                 <attribute name="horizontalHeaderHighlightSections">
+                  <bool>false</bool>
+                 </attribute>
+                 <attribute name="horizontalHeaderStretchLastSection">
+                  <bool>true</bool>
+                 </attribute>
+                </widget>
+               </item>
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QWidget" name="widget" native="true">
+                 <layout class="QHBoxLayout" name="horizontalLayout_7">
+                  <item>
+                   <widget class="QPushButton" name="btnCancelarEliminar">
+                    <property name="font">
+                     <font>
+                      <pointsize>12</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QPushButton {
+    background-color: #E0E0E0;
+    color: black; 
+    border-radius: 20px; 
+    border: 1px solid;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #FF8181;
+}
+
+QPushButton:pressed {
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Cancelar</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnEliminarFinal">
+                    <property name="font">
+                     <font>
+                      <pointsize>-1</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 25px; 
+    border: none;
+    
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Eliminar</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="ver">
+           <property name="styleSheet">
+            <string notr="true">border:none;</string>
+           </property>
+           <layout class="QVBoxLayout" name="verticalLayout_12">
+            <item>
+             <widget class="QWidget" name="widget" native="true">
+              <layout class="QVBoxLayout" name="verticalLayout_7">
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QLabel" name="Title_3">
+                 <property name="font">
+                  <font>
+                   <family>SansSerif</family>
+                   <pointsize>24</pointsize>
+                   <bold>true</bold>
+                  </font>
+                 </property>
+                 <property name="toolTip">
+                  <string/>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel{
+	border: none;
+	text-align: center;
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Buscar Producto</string>
+                 </property>
+                </widget>
+               </item>
+               <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                <widget class="QWidget" name="widget" native="true">
+                 <layout class="QHBoxLayout" name="horizontalLayout_8">
+                  <item>
+                   <widget class="QLabel" name="label_9">
+                    <property name="enabled">
+                     <bool>true</bool>
+                    </property>
+                    <property name="font">
+                     <font>
+                      <family>SansSerif</family>
+                      <pointsize>12</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="acceptDrops">
+                     <bool>false</bool>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLabel {
+    border: none;
+	background-color: transparent;
+	font-weight: bold;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Código:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="txtVerCodigo">
+                    <property name="font">
+                     <font>
+                      <family>SansSerif</family>
+                      <pointsize>12</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="toolTip">
+                     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}
+</string>
+                    </property>
+                    <property name="text">
+                     <string/>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnBuscarVer">
+                    <property name="font">
+                     <font>
+                      <pointsize>-1</pointsize>
+                      <bold>true</bold>
+                     </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 25px; 
+    border: none;
+    
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Buscar</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnLimpiarVer">
+                    <property name="styleSheet">
+                     <string notr="true">QPushButton {
+    background-color: #E0E0E0;
+    color: black; 
+    border-radius: 20px; 
+    border: 1px solid;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #FF8181;
+}
+
+QPushButton:pressed {
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                    </property>
+                    <property name="text">
+                     <string>Limpiar</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QTableWidget" name="tablaHistorial">
+                 <property name="styleSheet">
+                  <string notr="true">QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F4F4;
+    gridline-color: #CCCCCC;
+    color: #333333;
+	padding:2px;
+    border: 2px solid #45B1FF;
+    border-radius: 10px;
+}
+
+
+QHeaderView::section {
+	border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #45B1FF;
+    text-align: center;
+}
+
+QTableWidget::item:selected {
+    background-color: #2D9CDB; 
+    color: white;
+}
+</string>
+                 </property>
+                 <property name="gridStyle">
+                  <enum>Qt::PenStyle::NoPen</enum>
+                 </property>
+                 <attribute name="horizontalHeaderVisible">
+                  <bool>true</bool>
+                 </attribute>
+                 <attribute name="horizontalHeaderStretchLastSection">
+                  <bool>true</bool>
+                 </attribute>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="Page_Ventas">
+       <layout class="QVBoxLayout" name="verticalLayout_5">
+        <item>
+         <widget class="QWidget" name="frameVentas" native="true">
+          <property name="styleSheet">
+           <string notr="true">background: #A9DBFF;
+border: 1px solid black;
+border-radius: 10px;</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_14">
+           <item>
+            <widget class="QWidget" name="verticalWidget" native="true">
+             <property name="styleSheet">
+              <string notr="true">border:none;</string>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_13">
+              <item alignment="Qt::AlignmentFlag::AlignHCenter">
+               <widget class="QWidget" name="widget" native="true">
+                <layout class="QHBoxLayout" name="horizontalLayout_3">
+                 <item alignment="Qt::AlignmentFlag::AlignVCenter">
+                  <widget class="QLabel" name="Title_4">
+                   <property name="font">
+                    <font>
+                     <family>SansSerif</family>
+                     <pointsize>24</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="toolTip">
+                    <string/>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLabel{
+	border: none;
+	text-align: center;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Opciones de Venta</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QRadioButton" name="radioCodigo">
+                   <property name="styleSheet">
+                    <string notr="true">QRadioButton {
+    color: black;
+    border: none;
+    border-radius: 10px; 
+	font-size: 14px;
+	font-weight: bold;
+}
+
+QRadioButton::indicator:checked {
+    background-color: white;
+    border: 2px solid #2D7DD2; 
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Codigo</string>
+                   </property>
+                   <property name="checked">
+                    <bool>true</bool>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QRadioButton" name="radioNombre">
+                   <property name="styleSheet">
+                    <string notr="true">QRadioButton {
+    color: black;
+    border: none;
+    border-radius: 10px; 
+	font-size: 14px;
+	font-weight: bold;
+}
+
+QRadioButton::indicator:checked {
+    background-color: white;
+    border: 2px solid #2D7DD2; 
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Nombre</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item alignment="Qt::AlignmentFlag::AlignHCenter">
+               <widget class="QWidget" name="widget" native="true">
+                <layout class="QHBoxLayout" name="horizontalLayout_4">
+                 <item>
+                  <widget class="QLineEdit" name="txtBuscarVenta">
+                   <property name="font">
+                    <font>
+                     <family>SansSerif</family>
+                     <pointsize>12</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="toolTip">
+                    <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLineEdit {
+    border-bottom: 2px solid #45B1FF;
+	border-top: 1px solid #45B1FF;
+	border-left: 1px solid #45B1FF;
+	border-right: 1px solid #45B1FF;
+    background-color: white;
+    padding-left: 5px;
+}
+QLineEdit:focus {
+    border-bottom: 3px solid #0056b3;
+}
+</string>
+                   </property>
+                   <property name="text">
+                    <string/>
+                   </property>
+                  </widget>
+                 </item>
+                 <item alignment="Qt::AlignmentFlag::AlignRight">
+                  <widget class="QPushButton" name="btnBuscarVenta">
+                   <property name="font">
+                    <font>
+                     <pointsize>-1</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 25px; 
+    border: none;   
+    padding: 1px 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Buscar</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QWidget" name="widget" native="true">
+                <layout class="QHBoxLayout" name="horizontalLayout_5">
+                 <item>
+                  <widget class="QTableWidget" name="tablaVentas">
+                   <property name="maximumSize">
+                    <size>
+                     <width>654</width>
+                     <height>16777215</height>
+                    </size>
+                   </property>
+                   <property name="layoutDirection">
+                    <enum>Qt::LayoutDirection::LeftToRight</enum>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F4F4;
+    gridline-color: #CCCCCC;
+    color: #333333;
+	padding:2px;
+    border: 2px solid #45B1FF;
+    border-radius: 10px;
+}
+
+
+QHeaderView::section {
+	border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #45B1FF;
+    text-align: center;
+}
+
+QTableWidget::item:selected {
+    background-color: #2D9CDB; 
+    color: white;
+}
+</string>
+                   </property>
+                   <attribute name="horizontalHeaderDefaultSectionSize">
+                    <number>120</number>
+                   </attribute>
+                   <attribute name="horizontalHeaderStretchLastSection">
+                    <bool>true</bool>
+                   </attribute>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnFacturar">
+                   <property name="font">
+                    <font>
+                     <pointsize>-1</pointsize>
+                     <bold>true</bold>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: #6BDA3B;
+    color: #FFFFFF; 
+    border-radius: 25px; 
+    border: none;   
+    padding: 1px 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7BE04E;
+}
+
+QPushButton:pressed {
+    background-color: #5AC22D;
+    padding-top: 10px; 
+    padding-left: 20px;
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Generar Venta</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="Page_Reporte">
+       <layout class="QVBoxLayout" name="verticalLayout_15">
+        <item>
+         <widget class="QWidget" name="frameReportes" native="true">
+          <property name="styleSheet">
+           <string notr="true">QWidget {
+	background: #A9DBFF;
+	border: 1px solid black;
+	border-radius: 10px;
+}
+
+QPushButton {
+    background-color: #D3D3D3;
+    border: 1px solid;
+    color: black;
+    font-size: 14px;
+    padding: 8px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+QPushButton:checked {
+    background-color: #7ED957;
+    font-weight: bold;
+    border: 1px solid #000;
+}
+
+QTableWidget {
+    background-color: white;
+    border: 1px solid #000;
+	border-radius: 15px;
+}</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_16">
+           <item>
+            <widget class="QWidget" name="verticalWidget" native="true">
+             <property name="styleSheet">
+              <string notr="true">border:none;</string>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout">
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_9">
+                <item>
+                 <widget class="QPushButton" name="btnTabProductos">
+                  <property name="text">
+                   <string>Reportes de Productos</string>
+                  </property>
+                  <property name="checkable">
+                   <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                   <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                   <bool>true</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnTabVentas">
+                  <property name="styleSheet">
+                   <string notr="true"/>
+                  </property>
+                  <property name="text">
+                   <string>Reporte de Ventas</string>
+                  </property>
+                  <property name="checkable">
+                   <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                   <bool>true</bool>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QTableWidget" name="tablaReportes">
+                <property name="styleSheet">
+                 <string notr="true">QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F4F4;
+    gridline-color: #CCCCCC;
+    color: #333333;
+	padding:2px;
+    border: 2px solid #45B1FF;
+    border-radius: 10px;
+}
+
+
+QHeaderView::section {
+	border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #45B1FF;
+    text-align: center;
+}
+
+QTableWidget::item:selected {
+    background-color: #2D9CDB; 
+    color: white;
+}
+</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btnSalir">
+      <property name="text">
+       <string>Salir</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>btnMenuProductos</tabstop>
+  <tabstop>btnMenuVentas</tabstop>
+  <tabstop>btnMenuReportes</tabstop>
+  <tabstop>btnOpcionEliminar</tabstop>
+  <tabstop>btnOpcionVer</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

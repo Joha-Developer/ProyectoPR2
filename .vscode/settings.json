@@ -1,0 +1,12 @@
+{
+  "cmake.generator": "Ninja",
+  "cmake.cmakePath": "C:\\Program Files\\CMake\\bin\\cmake.exe",
+  "cmake.configureOnOpen": true,
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.configureArgs": [
+    "-DCMAKE_MAKE_PROGRAM=C:/Tools/ninja/ninja.exe"
+  ],
+  "cmake.environment": {
+    "PATH": "${env:PATH};C:\\Qt\\6.10.1\\mingw_64\\bin;C:\\Qt\\Tools\\mingw1310_64\\bin"
+  }
+}
